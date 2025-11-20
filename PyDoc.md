@@ -18,3 +18,6 @@ Gdy moduł nie jest rozpoznwalny jako aplikacja dostępna w systemie:
 `python3 -m pydoc -w MojaKlasa`
 
 `python3 -m pydoc -w MojModul/MojaKlasa`
+
+<img width="1915" height="911" alt="obraz" src="https://github.com/user-attachments/assets/b046c9a7-9cc9-4444-b008-d4cce1049912" />
+<img width="987" height="434" alt="obraz" src="https://github.com/user-attachments/assets/ba844061-c536-4209-95eb-192139efeda6" />
