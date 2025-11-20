@@ -9,4 +9,5 @@ To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
 
 `javadoc *.java`
 ## Wynik
-<img width="700" height="430" alt="obraz" src="https://github.com/user-attachments/assets/f3b9ca35-755e-4e04-ae22-50264d31cfc5" />
+<img width="934" height="604" alt="obraz" src="https://github.com/user-attachments/assets/5e825fbb-9a52-4e99-bb2c-d89a469a9ccf" />
+
