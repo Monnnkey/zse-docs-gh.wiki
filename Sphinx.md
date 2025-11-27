@@ -16,6 +16,6 @@ To narzędzie jest dostępne jako moduł do instalacji z managera pakietów `pip
 
 ## Wynik
 
-<img width="1193" height="619" alt="image" src="https://github.com/user-attachments/assets/01828b8e-c01d-4324-85a7-9aa4a622c0c9" />
+<img width="930" height="600" alt="image" src="https://github.com/user-attachments/assets/01828b8e-c01d-4324-85a7-9aa4a622c0c9" />
 
-<img width="1892" height="786" alt="image" src="https://github.com/user-attachments/assets/128ddac1-c67b-4050-a3f2-edce592f37b2" />
+<img width="930" height="600" alt="image" src="https://github.com/user-attachments/assets/128ddac1-c67b-4050-a3f2-edce592f37b2" />
