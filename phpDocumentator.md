@@ -7,6 +7,6 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum `pip` przez społeczno
 
 ## Wynik
 
-<img width="1615" height="911" alt="image" src="https://github.com/user-attachments/assets/2e76c5e6-91cc-4add-9c75-9fde30bf8883" />
+<img width="930" height="600" alt="image" src="https://github.com/user-attachments/assets/2e76c5e6-91cc-4add-9c75-9fde30bf8883" />
 
-<img width="1211" height="556" alt="image" src="https://github.com/user-attachments/assets/492c3b80-83cf-46a7-a061-00ed66a599b5" />
+<img width="930" height="600" alt="image" src="https://github.com/user-attachments/assets/492c3b80-83cf-46a7-a061-00ed66a599b5" />
